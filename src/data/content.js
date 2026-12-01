@@ -10,7 +10,7 @@ export const home = {
     'Our new Summer Office Hours are from 9:00 am to 5:00 pm.',
     'Due to the FREEZING temps that we have here in the mountains, you need to have a Heated Water Hose.',
   ],
-  winter: { title: 'Winter Hrs', lines: ['MON - SAT 9:00AM TO 3:00 PM', 'SUNDAYS 10:00 AM TO 3:00 PM.'] },
+  winter: { title: 'Winter Hrs', lines: ['MON - SAT 9:00AM TO 3:30 PM', 'SUNDAYS 10:00 AM TO 3:00 PM.'] },
   amenitiesTitle: 'Property amenities',
   amenities: [
     { icon: 'parking', text: 'Free parking' },
@@ -42,7 +42,7 @@ export const home = {
     { title: 'News #4', body: ['Due to the FREEZING temps that we have here in the mountains, you need to have a Heated Water Hose.'] },
     {
       title: 'News #5',
-      body: ['Our new Summer Office Hours are from 9:00 am to 5:00 pm.', 'Winter Hrs: MON – SAT 9:00AM TO 3:00 PM', 'SUNDAYS 10:00 AM TO 3:00 PM.'],
+      body: ['Our new Summer Office Hours are from 9:00 am to 5:00 pm.', 'Winter Hrs: MON – SAT 9:00AM TO 3:30 PM', 'SUNDAYS 10:00 AM TO 3:00 PM.'],
     },
   ],
   videos: ['2026/08/IMG_8127.mov', '2026/08/IMG_8105.mov'],
