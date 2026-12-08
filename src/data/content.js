@@ -45,7 +45,7 @@ export const home = {
       body: ['Our new Summer Office Hours are from 9:00 am to 5:00 pm.', 'Winter Hrs: MON – SAT 9:00AM TO 3:30 PM', 'SUNDAYS 10:00 AM TO 3:00 PM.'],
     },
   ],
-  videos: ['2026/08/IMG_8127.mov', '2026/08/IMG_8105.mov'],
+  videos: ['2026/08/IMG_8127.mov', '2026/08/IMG_8105.mov', '2026/12/willow-valley-5783.mp4'],
 };
 
 // Testimonials (home carousel + Customer Reviews page)
