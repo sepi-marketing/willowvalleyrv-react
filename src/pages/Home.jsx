@@ -62,7 +62,10 @@ function Hero() {
       <motion.div className="hero__hours glass" initial={{ opacity: 0, x: 30 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 1.4, duration: 0.8 }}>
         <Clock size={18} />
         <div>
-          <strong>Office Hours</strong>
+          <strong>Our Office Hours</strong>
+          <b>{home.winter.title}</b><br />
+          {home.winter.lines[0]}<br />
+          {home.winter.lines[1]}<br />
           <span>{home.notices[0]}</span>
         </div>
       </motion.div>

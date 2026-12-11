@@ -1,16 +1,22 @@
 // Page copy migrated verbatim from willowvalleyrv.com (Elementor pages).
 // Keep wording identical to the original site; only layout is new.
 
+const summerHours = 'Summer Hours: 9:00 am to 5:00 pm';
+const winterHours = {
+  title: 'New Winter Hours',
+  lines: ['Mon–Sat: 9:00 am to 4:00 pm', 'Sun: 10:00 am to 3:00 pm'],
+};
+
 export const home = {
   heroTitle: 'Willow Valley RV Resort',
   heroSubtitle: 'Campgrounds in Dillard, Georgia.',
   bookLabel: 'BOOK NOW!',
   welcome: 'Welcome to Willow Valley RV Resort',
   notices: [
-    'Our new Summer Office Hours are from 9:00 am to 5:00 pm.',
+    summerHours,
     'Due to the FREEZING temps that we have here in the mountains, you need to have a Heated Water Hose.',
   ],
-  winter: { title: 'Winter Hrs', lines: ['MON - SAT 9:00AM TO 3:30 PM', 'SUNDAYS 10:00 AM TO 3:00 PM.'] },
+  winter: winterHours,
   amenitiesTitle: 'Property amenities',
   amenities: [
     { icon: 'parking', text: 'Free parking' },
@@ -42,7 +48,7 @@ export const home = {
     { title: 'News #4', body: ['Due to the FREEZING temps that we have here in the mountains, you need to have a Heated Water Hose.'] },
     {
       title: 'News #5',
-      body: ['Our new Summer Office Hours are from 9:00 am to 5:00 pm.', 'Winter Hrs: MON – SAT 9:00AM TO 3:30 PM', 'SUNDAYS 10:00 AM TO 3:00 PM.'],
+      body: [winterHours.title, ...winterHours.lines, summerHours],
     },
   ],
   videos: ['2026/08/IMG_8127.mov', '2026/08/IMG_8105.mov', '2026/12/willow-valley-5783.mp4', '2026/12/willow-valley-4458.mp4'],
