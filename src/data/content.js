@@ -4,7 +4,7 @@
 const summerHours = 'Summer Hours: 9:00 am to 5:00 pm';
 const winterHours = {
   title: 'New Winter Hours',
-  lines: ['Mon–Sat: 9:00 am to 4:00 pm', 'Sun: 10:00 am to 3:00 pm'],
+  lines: ['Mon–Sat: 9:00 am to 3:30 pm', 'Sun: 10:00 am to 3:00 pm'],
 };
 
 export const home = {
