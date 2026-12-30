@@ -150,7 +150,7 @@ const siteTypes = [
 ];
 
 export const rates = {
-  title: 'Rates',
+  title: '2027 Rates',
   siteTypes,
   seasons: [
     {
@@ -159,18 +159,18 @@ export const rates = {
       name: 'Winter Season',
       months: [12, 1, 2, 3],
       prices: {
-        daily: { economy: { total: '$49.00' }, premium: { total: '$54.00' }, super: { total: '$64.00' }, river: { total: '$74.00' } },
+        daily: { economy: { total: '$55.00' }, premium: { total: '$60.00' }, super: { total: '$70.00' }, river: { total: '$80.00' } },
         weekly: {
-          economy: { total: '$300', perNight: '$ 42.85 /night' },
-          premium: { total: '$325', perNight: '$ 46.42 /night' },
-          super: { total: '$400', perNight: '$ 57.19 /night' },
-          river: { total: '$475', perNight: '$ 67.85/night' },
+          economy: { total: '$325', perNight: '$46.43/night' },
+          premium: { total: '$350', perNight: '$50.00/night' },
+          super: { total: '$425', perNight: '$60.71/night' },
+          river: { total: '$500', perNight: '$71.43/night' },
         },
         monthly: {
-          economy: { total: '$650', perNight: '$ 21.67/night' },
-          premium: { total: '$700', perNight: '$ 23.33/night' },
-          super: { total: '$750', perNight: '$ 25.00/night' },
-          river: { total: '$900', perNight: '$ 30.00/night' },
+          economy: { total: '$675', perNight: '$22.50/night' },
+          premium: { total: '$725', perNight: '$24.17/night' },
+          super: { total: '$775', perNight: '$25.83/night' },
+          river: { total: '$925', perNight: '$30.83/night' },
         },
       },
     },
@@ -180,18 +180,18 @@ export const rates = {
       name: 'Spring · Summer · Fall',
       months: [4, 5, 6, 7, 8, 9, 10, 11],
       prices: {
-        daily: { economy: { total: '$59.00' }, premium: { total: '$69.00' }, super: { total: '$79.00' }, river: { total: '$89.00' } },
+        daily: { economy: { total: '$65.00' }, premium: { total: '$75.00' }, super: { total: '$85.00' }, river: { total: '$95.00' } },
         weekly: {
-          economy: { total: '$350', perNight: '$ 50.00/night' },
-          premium: { total: '$400', perNight: '$ 57.14/night' },
-          super: { total: '$500', perNight: '$ 71.42/night' },
-          river: { total: '$575', perNight: '$ 82.14/ night' },
+          economy: { total: '$375', perNight: '$53.57/night' },
+          premium: { total: '$425', perNight: '$60.71/night' },
+          super: { total: '$525', perNight: '$75.00/night' },
+          river: { total: '$600', perNight: '$85.71/night' },
         },
         monthly: {
-          economy: { total: '$700', perNight: '$ 23.33/night' },
-          premium: { total: '$800', perNight: '$ 26.67/night' },
-          super: { total: '$900', perNight: '$ 30.00/night' },
-          river: { total: '$1,100', perNight: '$36.66/night' },
+          economy: { total: '$725', perNight: '$24.17/night' },
+          premium: { total: '$825', perNight: '$27.50/night' },
+          super: { total: '$925', perNight: '$30.83/night' },
+          river: { total: '$1,150', perNight: '$38.33/night' },
         },
       },
     },
